@@ -1,0 +1,11 @@
+.DS_Store
+*.log
+*.db*
+*.sqlite*
+*.plist
+*.conf
+*.mobileconfig
+*.original
+.env*
+__pycache__/
+private/
